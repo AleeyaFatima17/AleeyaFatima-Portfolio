@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4d7b9e"/><stop offset="1" stop-color="#7b74db"/></linearGradient></defs>
+<rect width="900" height="480" fill="#111a31"/><circle cx="760" cy="60" r="220" fill="url(#g)" opacity=".23"/><circle cx="80" cy="460" r="240" fill="url(#g)" opacity=".18"/>
+<rect x="95" y="75" width="710" height="330" rx="24" fill="#ffffff" opacity=".08" stroke="#ffffff" stroke-opacity=".25"/>
+<rect x="125" y="105" width="650" height="42" rx="10" fill="#ffffff" opacity=".12"/>
+<circle cx="150" cy="126" r="6" fill="#ff8e9e"/><circle cx="173" cy="126" r="6" fill="#ffd47a"/><circle cx="196" cy="126" r="6" fill="#6bd9b0"/>
+<rect x="130" y="175" width="205" height="190" rx="14" fill="url(#g)" opacity=".9"/>
+<rect x="360" y="175" width="385" height="18" rx="9" fill="#ffffff" opacity=".7"/><rect x="360" y="210" width="320" height="11" rx="6" fill="#ffffff" opacity=".3"/><rect x="360" y="235" width="350" height="11" rx="6" fill="#ffffff" opacity=".3"/>
+<rect x="360" y="280" width="105" height="35" rx="9" fill="url(#g)"/><rect x="480" y="280" width="105" height="35" rx="9" fill="#ffffff" opacity=".15"/>
+<text x="450" y="445" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#ffffff">AI SEARCH & DATA</text>
+<text x="450" y="472" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#c9d3e7">BFS · DFS · A* · Pandas</text></svg>
